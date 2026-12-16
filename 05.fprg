@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Kalkulyator" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a, b" type="Real" array="False" size="" />
+            <declare name="c" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <input variable="b" />
+            <output expression="&quot;1 qoshish&quot;" newline="True" />
+            <output expression="&quot;2 ayirish&quot;" newline="True" />
+            <output expression="&quot;3 kopaytirish&quot;" newline="True" />
+            <output expression="&quot;4 bolish&quot;" newline="True" />
+            <input variable="c" />
+            <if expression="c = 1">
+                <then>
+                    <output expression="a + b" newline="True" />
+                </then>
+                <else>
+                    <if expression="c = 2">
+                        <then>
+                            <output expression="a - b" newline="True" />
+                        </then>
+                        <else>
+                            <if expression="c = 3">
+                                <then>
+                                    <output expression="a * b" newline="True" />
+                                </then>
+                                <else>
+                                    <if expression="c = 4">
+                                        <then>
+                                            <if expression="b = 0">
+                                                <then>
+                                                    <output expression="&quot;Xato&quot;" newline="True" />
+                                                </then>
+                                                <else>
+                                                    <output expression="a / b" newline="True" />
+                                                </else>
+                                            </if>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;Xato&quot;" newline="True" />
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

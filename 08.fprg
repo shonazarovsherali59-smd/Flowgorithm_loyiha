@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Kopaytirish" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a, i" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="a * i" newline="True" />
+            </for>
+        </body>
+    </function>
+</flowgorithm>

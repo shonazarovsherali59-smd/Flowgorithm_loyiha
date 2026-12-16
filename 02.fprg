@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Juft_toq" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <if expression="a % 2 = 0">
+                <then>
+                    <output expression="&quot;Juft&quot;" newline="True" />
+                </then>
+                <else>
+                    <output expression="&quot;Toq&quot;" newline="True" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

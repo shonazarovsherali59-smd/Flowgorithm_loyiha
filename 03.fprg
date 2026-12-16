@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Yuza" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a, b, s, p" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <input variable="b" />
+            <assign variable="s" expression="a * b" />
+            <assign variable="p" expression="2 * (a + b)" />
+            <output expression="s" newline="True" />
+            <output expression="p" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

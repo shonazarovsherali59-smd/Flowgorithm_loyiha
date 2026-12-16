@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Chegirma" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a, b" type="Real" array="False" size="" />
+            <input variable="a" />
+            <if expression="a &gt;= 500000">
+                <then>
+                    <assign variable="b" expression="a * 0.85" />
+                </then>
+                <else>
+                    <if expression="a &gt;= 200000">
+                        <then>
+                            <assign variable="b" expression="a * 0.9" />
+                        </then>
+                        <else>
+                            <if expression="a &gt;= 100000">
+                                <then>
+                                    <assign variable="b" expression="a * 0.95" />
+                                </then>
+                                <else>
+                                    <assign variable="b" expression="a" />
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="b" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

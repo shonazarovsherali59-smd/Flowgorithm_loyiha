@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Baho" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <if expression="a &lt; 0 or a &gt; 100">
+                <then>
+                    <output expression="&quot;Xato&quot;" newline="True" />
+                </then>
+                <else>
+                    <if expression="a &gt;= 86">
+                        <then>
+                            <output expression="5" newline="True" />
+                        </then>
+                        <else>
+                            <if expression="a &gt;= 71">
+                                <then>
+                                    <output expression="4" newline="True" />
+                                </then>
+                                <else>
+                                    <if expression="a &gt;= 56">
+                                        <then>
+                                            <output expression="3" newline="True" />
+                                        </then>
+                                        <else>
+                                            <output expression="2" newline="True" />
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

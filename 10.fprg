@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Supermarket" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="n, i, a, b, s, c, p" type="Integer" array="False" size="" />
+            <input variable="n" />
+            <assign variable="s" expression="0" />
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <input variable="a" />
+                <input variable="b" />
+                <assign variable="s" expression="s + a * b" />
+            </for>
+            <output expression="s" newline="True" />
+            <input variable="p" />
+            <if expression="p &gt;= s">
+                <then>
+                    <assign variable="c" expression="p - s" />
+                    <output expression="c" newline="True" />
+                </then>
+                <else>
+                    <output expression="&quot;Pul yetmaydi&quot;" newline="True" />
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

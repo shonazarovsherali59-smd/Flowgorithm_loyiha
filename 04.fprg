@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Eng_katta" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a, b, c, d" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <input variable="b" />
+            <input variable="c" />
+            <assign variable="d" expression="a" />
+            <if expression="b &gt; d">
+                <then>
+                    <assign variable="d" expression="b" />
+                </then>
+                <else />
+            </if>
+            <if expression="c &gt; d">
+                <then>
+                    <assign variable="d" expression="c" />
+                </then>
+                <else />
+            </if>
+            <output expression="d" newline="True" />
+        </body>
+    </function>
+</flowgorithm>

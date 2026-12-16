@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Qoshish" />
+        <attribute name="authors" value="" />
+        <attribute name="about" value="" />
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters />
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size="" />
+            <input variable="a" />
+            <input variable="b" />
+            <assign variable="c" expression="a + b" />
+            <output expression="c" newline="True" />
+        </body>
+    </function>
+</flowgorithm>
